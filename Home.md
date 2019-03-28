@@ -129,7 +129,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - relevant_info_url : 関連情報のURL
    - node_id : ノードのID
 
-## リソースの更新
+## 更新
 - Httpメソッド : PUT, PATCH
 - URL : /api/relevant_infos/{relevant info id}/
 - パラメーター : 
@@ -140,3 +140,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - relevant_title : 関連情報の名前
    - relevant_url : 関連情報のURL
    - node_id : ノードのID
+
+## 削除
+- Httpメソッド : DELETE
+- URL : /api/relevant_infos/{relevant info id}/
