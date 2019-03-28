@@ -1,4 +1,4 @@
-How to set up development environment
+How to set up the development environment
 ===
 To work on this app locally, please follow the instructions below.
 
