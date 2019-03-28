@@ -8,7 +8,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 - DELETEメソッド : リソースの削除
 
 # テーマ
-## リソースの取得
+## 取得
 - Httpメソッド : GET
 - URL : /api/themes/
 - 検索クエリー : 
@@ -20,7 +20,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - theme_description: テーマの説明
    - root_node_id: ルートノードのID
 
-## リソースの作成
+## 作成
 - Httpメソッド : POST
 - URL : /api/themes/
 - パラメーター : 
@@ -34,7 +34,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - theme_description: テーマの説明
    - root_node_id: ルートノードのID
 
-## リソースの更新
+## 更新
 - Httpメソッド : PUT, PATCH
 - URL : /api/themes/{theme id}/
 - パラメーター : 
@@ -47,7 +47,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - root_node_id: ルートノードのID
 
 # ノード
-## リソースの取得
+## 取得
 - Httpメソッド : GET
 - URL : /api/nodes/
 - 検索クエリー : 
@@ -64,7 +64,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - child_nodes_id: 子ノードのID
    - theme_id: ノードが属するテーマのID
 
-## リソースの作成
+## 作成
 - Httpメソッド : POST
 - URL : /api/nodes/
 - パラメーター : 
@@ -79,9 +79,9 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - node_type : ノードの種類
    - node_description : ノードの説明
 
-## リソースの更新
+## 更新
 - Httpメソッド : PUT, PATCH
-- URL : /api/themes/{node id}/
+- URL : /api/nodes/{node id}/
 - パラメーター : 
    - node_name : ノード名
    - node_type : ノードの種別
@@ -95,16 +95,46 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - child_nodes_id: 子ノードのID
    - theme_id: ノードが属するテーマのID
 
-## リソースの削除
+## 削除
 - Httpメソッド : DELETE
-- URL : /api/themes/{node id}/
+- URL : /api/nodes/{node id}/
 
 # 関連情報
-## リソースの取得
+## 取得
 - Httpメソッド : GET
-- URL : /api/nodes/
+- URL : /api/relevant_infos/
 - 検索クエリー : 
    - id : 関連情報のID
    - title : 関連情報の名前
    - url : 関連情報のURL
+   - node_id : ノードのID
+- レスポンス : 
+   - relevant_info_id : 関連情報のID
+   - relevant_title : 関連情報の名前
+   - relevant_url : 関連情報のURL
+   - node_id : ノードのID
+
+## 作成
+- Httpメソッド : POST
+- URL : /api/relevant_infos/
+- パラメーター : 
+   - relevant_url : 関連情報のURL
+   - relevant_title : 関連情報の名前
+   - node_id : ノードのID
+- レスポンス : 
+   - relevant_info_id : 関連情報のID
+   - relevant_title : 関連情報の名前
+   - relevant_info_url : 関連情報のURL
+   - node_id : ノードのID
+
+## リソースの更新
+- Httpメソッド : PUT, PATCH
+- URL : /api/relevant_infos/{relevant info id}/
+- パラメーター : 
+   - relevant_url : ノードのID
+   - relevant_title : ノード名
+- レスポンス
+   - relevant_info_id : 関連情報のID
+   - relevant_title : 関連情報の名前
+   - relevant_url : 関連情報のURL
    - node_id : ノードのID
