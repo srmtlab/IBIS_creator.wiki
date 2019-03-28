@@ -1,4 +1,4 @@
-How to deploy IBIS CREATOR
+How to deploy the IBIS CREATOR
 ===
 ### Build the app
 ```bash
