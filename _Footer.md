@@ -1,1 +1,0 @@
-Copyright (C) 2019 白松研究室 All Rights Reserved.
