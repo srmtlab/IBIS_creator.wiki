@@ -23,7 +23,7 @@ Open `local_settings.json` and modify below variable
 "ALLOWED_HOSTS": ["example.com","example.jp"],
 ```
 
-## migrate database
+### migrate database
 ```bash
 python3 manage.py migrate --settings config.settings.production
 python3 manage.py makemigrations IBIS_creator --settings config.settings.production
