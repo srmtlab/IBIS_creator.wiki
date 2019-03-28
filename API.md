@@ -1,3 +1,6 @@
+How to use the API
+===
+
 IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 - GETメソッド : リソースの取得（複数・一部）
 - POSTメソッド : リソースの作成
