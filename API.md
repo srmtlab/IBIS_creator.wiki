@@ -74,7 +74,8 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 - URL : /api/nodes/
 - パラメーター : 
    - node_name: ノード名
-   - node_type: ノードの種別
+   - node_type: ノードの種別, 許可されているノードの種類は以下になります．
+      - Issue, Idea, Merit, Demerit, Example, Reason, Opinion
    - node_description: ノードの説明，この項目は必須ではありません．
    - parent_node_id: 親ノードのID．
 - レスポンス
