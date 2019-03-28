@@ -7,6 +7,8 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 - PATCHメソッド : リソースの更新（一部）
 - DELETEメソッド : リソースの削除
 
+レスポンスはjson形式になっています．
+
 # テーマ
 ## 取得
 - Httpメソッド : GET
