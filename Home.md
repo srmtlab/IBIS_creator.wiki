@@ -95,6 +95,9 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - child_nodes_id: 子ノードのID
    - theme_id: ノードが属するテーマのID
 
+## リソースの削除
+- Httpメソッド : DELETE
+- URL : /api/themes/{node id}/
 
 # 関連情報
 ## リソースの取得
