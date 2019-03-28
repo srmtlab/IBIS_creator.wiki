@@ -36,7 +36,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 
 ## 更新
 - Httpメソッド : PUT, PATCH
-- URL : /api/themes/{theme id}/
+- URL : /api/themes/{テーマID}/
 - パラメーター : 
    - theme_name : テーマ名
    - theme_description : テーマの説明
@@ -80,7 +80,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 
 ## 更新
 - Httpメソッド : PUT, PATCH
-- URL : /api/nodes/{node id}/
+- URL : /api/nodes/{ノードID}/
 - パラメーター : 
    - node_name : ノード名
    - node_type : ノードの種別
@@ -96,7 +96,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 
 ## 削除
 - Httpメソッド : DELETE
-- URL : /api/nodes/{node id}/
+- URL : /api/nodes/{ノードID}/
 
 # 関連情報
 ## 取得
@@ -128,7 +128,7 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 
 ## 更新
 - Httpメソッド : PUT, PATCH
-- URL : /api/relevant_infos/{relevant info id}/
+- URL : /api/relevant_infos/{関連情報のID}/
 - パラメーター : 
    - relevant_url : ノードのID
    - relevant_title : ノード名
@@ -140,4 +140,4 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
 
 ## 削除
 - Httpメソッド : DELETE
-- URL : /api/relevant_infos/{relevant info id}/
+- URL : /api/relevant_infos/{関連情報のID}/
