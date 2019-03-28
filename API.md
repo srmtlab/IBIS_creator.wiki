@@ -72,7 +72,6 @@ IBIS CREATORのAPIはRESTful APIの仕様に準拠しています．
    - node_type: ノードの種別
    - node_description: ノードの説明，この項目は必須ではありません．
    - parent_node_id: 親ノードのID．
-   - theme_id: テーマID．
 - レスポンス
    - node_id : ノードのID
    - node_name : ノード名
