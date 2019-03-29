@@ -78,7 +78,7 @@ server {
 	}
 }
 ```
-Symlink to this file from /etc/nginx/sites-enabled so nginx can see it and Restart nginx:
+Symlink to this file from /etc/nginx/sites-enabled so nginx can see it, and Restart nginx:
 ```bash
 ln -s /etc/nginx/sites-available/ibiscreator /etc/nginx/sites-enabled/ibiscreator
 nginx -s reload
