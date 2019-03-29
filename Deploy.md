@@ -80,6 +80,7 @@ server {
 ```
 Restart nginx:
 ```bash
+ln -s /etc/nginx/sites-available/ibiscreator /etc/nginx/sites-enabled/ibiscreator
 nginx -s reload
 exit
 ```
