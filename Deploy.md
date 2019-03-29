@@ -84,7 +84,7 @@ nginx -s reload
 exit
 ```
 
-### run the app
+## run the app
 ```bash
 daphne -p 8000 config.asgi:application
 ```
