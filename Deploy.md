@@ -1,6 +1,6 @@
 How to deploy the IBIS CREATOR
 ===
-### Build the app
+## Build the app
 ```bash
 git clone https://github.com/srmtlab/IBIS_creator.git
 cd IBIS_creator
@@ -32,4 +32,59 @@ python3 manage.py collectstatic --settings config.settings.production
 python3 manage.py migrate --settings config.settings.production
 python3 manage.py makemigrations IBIS_creator --settings config.settings.production
 python3 manage.py migrate --settings config.settings.production
+```
+### set up the proxy server
+You have to set up the proxy server to be told to proxy traffic to the running Daphne instances. 
+In this section I write the proxy server setting about Nginx.  
+```bash
+sudo -i 
+cd /etc/nginx/sites-available
+touch ibiscreator
+```
+Open `ibiscreator` and modify below setting, 
+```
+# this setting is about IBIS CREATOR
+
+upstream ibiscreator {
+    server localhost:8000;
+}
+
+map $http_upgrade $connection_upgrade {
+    default Upgrade;
+    ''      close;
+}
+
+server {
+        listen 80;
+        listen [::]:80;
+
+        server_name ibiscreator.com;
+
+        location / {
+	         proxy_set_header Host $host;
+                 proxy_set_header X-Real-IP $remote_addr;
+		 proxy_set_header X-Forwarded-Proto $scheme;
+		 proxy_set_header X-Forwarded-Port $server_port;
+                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                 proxy_pass http://ibiscreator;
+		 proxy_http_version 1.1;
+		 proxy_set_header Upgrade $http_upgrade;
+        	 proxy_set_header Connection $connection_upgrade;
+        	 proxy_read_timeout 900s;
+        }
+
+	location /static/ {
+		 alias {{ STATIC_ROOT : The absolute path to the directory where will locate static files for deployment }} ;
+	}
+}
+```
+Restart nginx:
+```bash
+nginx -s reload
+exit
+```
+
+### run the app
+```bash
+daphne -p 8000 config.asgi:application
 ```
