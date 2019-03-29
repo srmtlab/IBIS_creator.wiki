@@ -74,11 +74,11 @@ server {
         }
 
 	location /static/ {
-		 alias {{ STATIC_ROOT : The absolute path to the directory where will locate static files for deployment }} ;
+		 alias /path/to/your/ibiscreator/STATIC_ROOT; # IBIS CREATOR's static files - amend as required
 	}
 }
 ```
-Restart nginx:
+Symlink to this file from /etc/nginx/sites-enabled so nginx can see it and Restart nginx:
 ```bash
 ln -s /etc/nginx/sites-available/ibiscreator /etc/nginx/sites-enabled/ibiscreator
 nginx -s reload
