@@ -89,3 +89,7 @@ exit
 ```bash
 daphne -p 8000 config.asgi:application
 ```
+if you run the app in background
+```bash
+nohup daphne -p 8000 config.asgi:application &
+```
