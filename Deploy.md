@@ -74,7 +74,7 @@ server {
         }
 
 	location /static/ {
-		 alias /path/to/your/ibiscreator/STATIC_ROOT; # IBIS CREATOR's static files - amend as required
+		 alias /path/to/your/ibiscreator/STATIC_ROOT/; # IBIS CREATOR's static files - amend as required
 	}
 }
 ```
