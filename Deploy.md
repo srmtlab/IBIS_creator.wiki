@@ -11,7 +11,7 @@ python3 SetUp.py
 Open `local_settings.json` and modify below variable
 - ALLOWED_HOSTS : the host/domain names that IBIS CREATOR can serve
 ```json
-"ALLOWED_HOSTS": ["example.com","example.jp"],
+"ALLOWED_HOSTS": ["ibiscreator.com"],
 ```
 - STATIC_ROOT : The absolute path to the directory where will locate static files for deployment.
 - If you publish data in IBIS CREATOR as Linked Open Data, you should set below variable
