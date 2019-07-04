@@ -46,7 +46,7 @@ Open `ibiscreator` and modify below setting,
 # this setting is about IBIS CREATOR
 
 upstream ibiscreator {
-    server localhost:8000;
+    server 127.0.0.1:8000;
 }
 
 map $http_upgrade $connection_upgrade {
